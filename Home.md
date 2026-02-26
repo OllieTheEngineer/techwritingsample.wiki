@@ -5,7 +5,7 @@ Technical Writing Sample
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
-![An image.](https://github.com/OllieTheEngineer/techwritingsample/commit/5eef5aede869842ed00c70206ae0dc2e0d1a4771#diff-f4bdd4e80b254b6148886e40428457b052dbdf8377499772717a9ea68af75402)
+![An image.](https://github.com/OllieTheEngineer/techwritingsample/blob/5eef5aede869842ed00c70206ae0dc2e0d1a4771/CertificateOfCompletion_Strategically%20Leading%20Lean%20Six%20Sigma%20Programs.pdf)
 ## Heading 2
 Here is my text
 
