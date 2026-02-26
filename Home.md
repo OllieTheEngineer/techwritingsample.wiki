@@ -1,3 +1,9 @@
+# Table of Contents
+
+1. [My Topic Title](#My-Topic-Title)
+2. [My Second Topic Title](#My-Second-[text](url)Topic-Title)
+
+
 # Heading 1
 Technical Writing Sample
 
