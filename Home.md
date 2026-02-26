@@ -5,7 +5,8 @@ Technical Writing Sample
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
-![An image.](https://github.com/OllieTheEngineer/techwritingsample/blob/5eef5aede869842ed00c70206ae0dc2e0d1a4771/CertificateOfCompletion_Strategically%20Leading%20Lean%20Six%20Sigma%20Programs.pdf)
+![Certificate of Completion](url)
+
 ## Heading 2
 Here is my text
 
