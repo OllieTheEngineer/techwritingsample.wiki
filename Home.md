@@ -5,12 +5,15 @@ Technical Writing Sample
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
-
+![An image.](https://github.com/OllieTheEngineer/techwritingsample/commit/5eef5aede869842ed00c70206ae0dc2e0d1a4771#diff-f4bdd4e80b254b6148886e40428457b052dbdf8377499772717a9ea68af75402)
 ## Heading 2
 Here is my text
 
 ### Heading 3
 Welcome to the techwritingsample wiki!
+
+***
+
 
 | Information Type | Description |
 --- | --- 
@@ -25,3 +28,5 @@ Welcome to the techwritingsample wiki!
 [olivinanzali07@gmail.com](mailto.olivinanzali07@gmail.com)
 
 
+
+***
