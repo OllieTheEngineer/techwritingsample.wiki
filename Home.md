@@ -1,10 +1,10 @@
 # Table of Contents
 
-1. [My Topic Title](#My-Topic-Title)
-2. [My Second Topic Title](#My-Second-[text](url)Topic-Title)
+1. [Technical Writing Overview](#Technical-Writing)
+2. [My Second Topic Title](#My-Second-Topic-Title)
 
 
-# Heading 1
+# Technical Writing
 Technical Writing Sample
 
 | col1 | col2 | col3 |
