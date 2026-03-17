@@ -13,14 +13,17 @@ Technical Writing Sample
 
 ![Certificate of Completion](url)
 
-## Heading 2
-Here is my text
+## Youtube Embeded Links
+Here is my link
 
-### Heading 3
-Welcome to the techwritingsample wiki!
+<div align="left>
+      <a href="https://www.youtube.com/watch?v=RZF34wQEv0Y&pp=ygURdGVjaG5pY2FsIHdyaXRpbmc%3D">
+            <img src="https://i.ytimg.com/vi/RZF34wQEv0Y/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDmQajz9lNUUPN_Sclnocgnie8wWw">
+     </a>
+</div>
 
-***
-
+### Table Demo
+#### Welcome to the techwritingsample wiki!
 
 | Information Type | Description |
 --- | --- 
@@ -32,6 +35,7 @@ Welcome to the techwritingsample wiki!
 --- | --- | ---
 | col1 text | col2 text | col3 text |
 
+## Embeded Email Link##
 [olivinanzali07@gmail.com](mailto.olivinanzali07@gmail.com)
 
 
