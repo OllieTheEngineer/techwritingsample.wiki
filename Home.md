@@ -1,4 +1,4 @@
-# Table of Contents
+ Table of Contents
 
 1. [Technical Writing Overview](#Technical-Writing)
 2. [My Second Topic Title](#My-Second-Topic-Title)
