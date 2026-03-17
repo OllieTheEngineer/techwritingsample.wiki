@@ -79,10 +79,14 @@ After you have selected one of these action nodes, n8n will ask to create a cred
 5. You will be asked if you want to allow n8n to have access to your Google account, check the checkbox, and click continue.
 <img width="1030" height="795" alt="Screen Shot 2026-03-17 at 4 22 47 PM" src="https://github.com/user-attachments/assets/49bb5076-5af8-4678-be17-8450546983b2" />
 
+
+
 6. Google account should be connected to n8n. Your confirmation will be this green banner that says "Account connected".
 <img width="593" height="162" alt="Screen Shot 2026-03-17 at 4 24 12 PM" src="https://github.com/user-attachments/assets/47763997-1267-4abd-9ea9-b0f31499e5ef" />
 
-7. Once your Google account is connected, you can utilize different gmail nodes based on the action you want your workflow to perform.
+
+
+7. Now that your Google account is connected, you can utilize different gmail nodes based on the action you want your workflow to perform.
 
 ## Conclusion
 
