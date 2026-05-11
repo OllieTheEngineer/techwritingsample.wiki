@@ -5,7 +5,7 @@
 3. [Prerequisites](#Prerequisites)
 4. [How to set up n8n account](#How-to-set-up-n8n-account)
 5. [How to set up Gmail authentication](#How-to-set-up-Gmail-Authentication)
-6. [Prerequisites](#Prerequisites)
+6. [Conclusion](#Conclusion)
 
 # Summary
 n8n is a workflow automation tool used to automated business processes, build AI agents, and create automated workflows to lessen tedious manual tasks. In this section we will cover how to integrate GMAIL with n8n through API authentication so you can use gmail in your workflows. This will be an easy how to for project managers, developers, and business analysts. In the end, you will be able to ustilize Gmail in your n8n workflows.
